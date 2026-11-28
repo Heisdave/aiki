@@ -1,0 +1,19 @@
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+
+# Never commit keypairs or secrets. Program and wallet keypairs live
+# outside the repo or under target/ (already ignored above).
+*-keypair.json
+*-keypair*.json
+keys.local.json
+demo-wallet.json
+.env
+.env.*
+
+# Working logs from local deploys
+*.log

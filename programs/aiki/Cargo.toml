@@ -1,0 +1,21 @@
+[package]
+name = "aiki"
+version = "0.1.0"
+description = "Aiki: a mini escrow for jobs on Solana devnet"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "aiki"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+
+
+[dependencies]
+anchor-lang = "0.31.1"
